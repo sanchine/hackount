@@ -27,5 +27,9 @@ export function useTransactions() {
     setTransactions(prev => [...prev, newTransaction])
   }
 
-  return { transactions, addTransaction }
+  function removeTransaction(id: string) {
+      setTransactions(prev => prev.filter(t => t.id !== id))
+  }
+
+  return { transactions, addTransaction, removeTransaction }
 }
