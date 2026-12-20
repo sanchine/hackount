@@ -1,5 +1,7 @@
 export type TransactionType = 'income' | 'expense';
 
+export type TransactionFilter = 'all' | 'income' | 'expense'
+
 export interface Transaction {
     id: string;
     type: TransactionType;
